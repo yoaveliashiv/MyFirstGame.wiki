@@ -2,5 +2,5 @@
  
 **AutomaticPlay class:** You can choose any of the scenarios and the game will run automatically and display the final result.    
 **AlgoGameRooboteStart class:** Chooses where to put the robots at the beginning of the game based on the value of the highest fruit.      
-**AlgoGameWhereTheRoobotsGo class**:An algorithm that selects a different target for each robot in the game according to the distance  
+**AlgoGameWhereTheRoobotsGo class**:An algorithm that selects a different target for each robot in the game according to the distance.
 
