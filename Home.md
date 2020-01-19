@@ -7,4 +7,4 @@ At each level there are nodes and ways between nodes. In addition, robots and fr
 **The game has two interfaces:**    
 Manual interface where every move the user has to choose where he wants to move the robot.  
 An automatic interface where the robots move in each move according to the algorithm in the game. The algorithm should be as efficient as possible.
-
+**Video how to use the game**:
